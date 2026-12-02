@@ -202,13 +202,9 @@ The whole posse, free for your desktop. Click a picture to see it full size.
 
 <table>
 <tr>
-<td width="50%" align="center">
-<a href="wallpapers/pixel-posse-wallpaper-2560x1440.png"><img src="assets/previews/pc-case-pixel.jpg" alt="Pixel art: the posse inside a giant PC case"></a><br>
+<td colspan="2" align="center">
+<a href="wallpapers/pixel-posse-wallpaper-2560x1440.png"><img src="assets/previews/pc-case-pixel.jpg" width="50%" alt="Pixel art: the posse inside a giant PC case"></a><br>
 <b>Pixel PC · it moves!</b>
-</td>
-<td width="50%" align="center">
-<a href="wallpapers/illustrated/pixel-posse-comic-cover-2560x1440.png"><img src="assets/previews/comic-cover.jpg" alt="Comic book cover: Pixel Posse vs. the Glitch Gang"></a><br>
-<b>Comic Cover</b>
 </td>
 </tr>
 <tr>
@@ -235,6 +231,10 @@ The whole posse, free for your desktop. Click a picture to see it full size.
 <td width="50%" align="center">
 <a href="wallpapers/illustrated/pixel-posse-comic-panels-2560x1440.png"><img src="assets/previews/comic-panels.jpg" alt="Comic book page: one panel per mascot against their villain"></a><br>
 <b>Comic Panels</b>
+</td>
+<td width="50%" align="center">
+<a href="wallpapers/illustrated/pixel-posse-comic-cover-2560x1440.png"><img src="assets/previews/comic-cover.jpg" alt="Comic book cover: Pixel Posse vs. the Glitch Gang"></a><br>
+<b>Comic Cover</b>
 </td>
 </tr>
 </table>
