@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="wallpapers/pixel-posse-wallpaper-1920x1080.png" width="100%" alt="The Pixel Posse around a campfire in the desert at night: eight pixel-art mascots, a horse and a parrot">
+<img src="assets/pixel-posse-banner.gif" width="100%" alt="The Pixel Posse inside a giant PC case: eight pixel-art mascots, a horse and a parrot among glowing fans and RAM sticks">
 
 <img src="assets/pixel-posse-icon-256.png" width="110" alt="Pixel Posse icon: an eight-sided badge with a band in each program's color">
 
 # The Pixel Posse
 
-**Eight free Windows helpers. Eight pixel-art mascots. One campfire.**
+**Eight free Windows helpers. Eight pixel-art mascots. One very crowded PC.**
 *Each one fixes one thing on your PC, in plain words.*
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6)
@@ -198,10 +198,10 @@ In PowerShell: `Get-FileHash .\PixelPosse-All.zip -Algorithm SHA256`.
 
 ## 🖼️ Wallpapers
 
-The whole posse around the campfire, free for your desktop.
+The whole posse inside a giant PC case, free for your desktop.
 
 <div align="center">
-<a href="wallpapers/pixel-posse-wallpaper-2560x1440.png"><img src="wallpapers/pixel-posse-wallpaper-1920x1080.png" width="480" alt="Pixel Posse wallpaper preview"></a>
+<a href="wallpapers/pixel-posse-wallpaper-2560x1440.png"><img src="wallpapers/pixel-posse-wallpaper-1920x1080.png" width="480" alt="Pixel Posse wallpaper: the posse inside a giant PC case"></a>
 </div>
 
 | Size | Still picture | Live (moving, loops) |
@@ -210,6 +210,8 @@ The whole posse around the campfire, free for your desktop.
 | 2560 × 1440 | [PNG](wallpapers/pixel-posse-wallpaper-2560x1440.png) | [MP4](wallpapers/pixel-posse-live-wallpaper-2560x1440.mp4) |
 
 To use a live wallpaper, open the MP4 in a free wallpaper program such as Lively Wallpaper.
+
+**More styles soon:** an anime poster of the posse on the charge, and a comic-book page. They come here when they are ready.
 
 The posse also dresses up for eight holidays (Halloween, Christmas and more). The costumes come on by themselves on
 the right days, and you can turn them off in each program.
