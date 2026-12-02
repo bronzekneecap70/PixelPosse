@@ -204,11 +204,21 @@ The whole posse, free for your desktop. Click a picture to see it full size.
 <tr>
 <td width="50%" align="center">
 <a href="wallpapers/pixel-posse-wallpaper-2560x1440.png"><img src="assets/previews/pc-case-pixel.jpg" alt="Pixel art: the posse inside a giant PC case"></a><br>
-<b>Pixel PC</b> · also moves!
+<b>Pixel PC · it moves!</b>
 </td>
+<td width="50%" align="center">
+<a href="wallpapers/illustrated/pixel-posse-comic-cover-2560x1440.png"><img src="assets/previews/comic-cover.jpg" alt="Comic book cover: Pixel Posse vs. the Glitch Gang"></a><br>
+<b>Comic Cover</b>
+</td>
+</tr>
+<tr>
 <td width="50%" align="center">
 <a href="wallpapers/illustrated/pixel-posse-cartoon-pc-2560x1440.png"><img src="assets/previews/cartoon-pc.jpg" alt="Cartoon: the posse goofing around inside a PC case"></a><br>
 <b>Cartoon PC</b>
+</td>
+<td width="50%" align="center">
+<a href="wallpapers/illustrated/pixel-posse-cartoon-pc-2-2560x1440.png"><img src="assets/previews/cartoon-pc-2.jpg" alt="Cartoon: the posse relaxing inside a PC case with popcorn"></a><br>
+<b>Cartoon PC 2</b>
 </td>
 </tr>
 <tr>
@@ -217,8 +227,14 @@ The whole posse, free for your desktop. Click a picture to see it full size.
 <b>Anime Charge</b>
 </td>
 <td width="50%" align="center">
-<a href="wallpapers/illustrated/pixel-posse-comic-panels-2560x1440.png"><img src="assets/previews/comic-panels.jpg" alt="Comic book: Pixel Posse vs. the Glitch Gang, one panel per mascot"></a><br>
-<b>Comic: Pixel Posse vs. the Glitch Gang</b>
+<a href="wallpapers/illustrated/pixel-posse-anime-charge-2-2560x1440.png"><img src="assets/previews/anime-charge-2.jpg" alt="Anime: Sgt. Bootstrap leads the posse charge, close up"></a><br>
+<b>Anime Charge 2</b>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="wallpapers/illustrated/pixel-posse-comic-panels-2560x1440.png"><img src="assets/previews/comic-panels.jpg" alt="Comic book page: one panel per mascot against their villain"></a><br>
+<b>Comic Panels</b>
 </td>
 </tr>
 </table>
@@ -227,8 +243,11 @@ The whole posse, free for your desktop. Click a picture to see it full size.
 |---|---|---|
 | Pixel PC | [PNG](wallpapers/pixel-posse-wallpaper-1920x1080.png) · [moving MP4](wallpapers/pixel-posse-live-wallpaper-1920x1080.mp4) | [PNG](wallpapers/pixel-posse-wallpaper-2560x1440.png) · [moving MP4](wallpapers/pixel-posse-live-wallpaper-2560x1440.mp4) |
 | Cartoon PC | [PNG](wallpapers/illustrated/pixel-posse-cartoon-pc-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-cartoon-pc-2560x1440.png) |
+| Cartoon PC 2 | [PNG](wallpapers/illustrated/pixel-posse-cartoon-pc-2-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-cartoon-pc-2-2560x1440.png) |
 | Anime Charge | [PNG](wallpapers/illustrated/pixel-posse-anime-charge-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-anime-charge-2560x1440.png) |
-| Comic | [PNG](wallpapers/illustrated/pixel-posse-comic-panels-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-comic-panels-2560x1440.png) |
+| Anime Charge 2 | [PNG](wallpapers/illustrated/pixel-posse-anime-charge-2-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-anime-charge-2-2560x1440.png) |
+| Comic Panels | [PNG](wallpapers/illustrated/pixel-posse-comic-panels-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-comic-panels-2560x1440.png) |
+| Comic Cover | [PNG](wallpapers/illustrated/pixel-posse-comic-cover-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-comic-cover-2560x1440.png) |
 
 To use the moving wallpaper, open the MP4 in a free wallpaper app like Lively Wallpaper.
 
