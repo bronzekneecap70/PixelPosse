@@ -1,0 +1,13 @@
+{
+  "owner": "bronzekneecap70",
+  "apps": [
+    { "id": "settings-sensei",         "name": "Settings Sensei",          "repo": "SettingsSensei",   "exe": "SettingsSensei.exe",      "mascot": "Master RAMen" },
+    { "id": "cowboy-cooling",          "name": "Cowboy Cooling",           "repo": "cowboy-cooling",   "exe": "CowboyCooling.exe",       "mascot": "Deputy Degrees" },
+    { "id": "take-me-to-your-speaker", "name": "Take Me To Your Speaker",  "repo": "tmtys",            "exe": "TakeMeToYourSpeaker.exe", "mascot": "Earl E. Adopter" },
+    { "id": "sergeant-startup",        "name": "Sergeant Startup",         "repo": "sergeant-startup", "exe": "SergeantStartup.exe",     "mascot": "Sgt. Bootstrap" },
+    { "id": "captain-storage",         "name": "Captain Storage",          "repo": "captain-storage",  "exe": "CaptainStorage.exe",      "mascot": "Captain Gigabeard" },
+    { "id": "input-inspector",         "name": "Input Inspector",          "repo": "input-inspector",  "exe": "InputInspector.exe",      "mascot": "Detective Ohms" },
+    { "id": "lag-ranger",              "name": "Lag Ranger",               "repo": "lag-ranger",       "exe": "LagRanger.exe",           "mascot": "Network Nigel" },
+    { "id": "eagle-eye",               "name": "Eagle Eye",                "repo": "eagle-eye",        "exe": "EagleEye.exe",            "mascot": "Agent Talon" }
+  ]
+}

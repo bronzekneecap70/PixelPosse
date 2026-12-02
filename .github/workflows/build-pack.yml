@@ -1,0 +1,65 @@
+name: Build the pack
+
+# Publishes one release with PixelPosse-All.zip plus each app's .exe.
+# Daily run: publishes only when an app has a new version.
+# "Run workflow" button: publishes now (untick "force" to publish only on news).
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Publish even if no app has a new version"
+        type: boolean
+        default: true
+  schedule:
+    - cron: "23 9 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-pack
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download the apps and build the zip
+        id: build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
+        run: python tools/build_pack.py
+
+      - name: Publish the release
+        if: steps.build.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.build.outputs.tag }}
+          TITLE: ${{ steps.build.outputs.title }}
+        run: |
+          cd dist
+          gh release create "$TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "$TITLE" \
+            --notes-file release-notes.md \
+            --latest \
+            PixelPosse-All.zip *.exe SHA256SUMS.txt
+
+      - name: Summary
+        if: always()
+        run: |
+          if [ "${{ steps.build.outputs.publish }}" = "true" ]; then
+            echo "Published ${{ steps.build.outputs.tag }}." >> "$GITHUB_STEP_SUMMARY"
+            cat dist/release-notes.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No app has a new version. Nothing published." >> "$GITHUB_STEP_SUMMARY"
+          fi
