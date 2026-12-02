@@ -198,20 +198,39 @@ To check a file in PowerShell, run `Get-FileHash .\PixelPosse-All.zip -Algorithm
 
 ## 🖼️ Wallpapers
 
-The whole posse packed inside a giant PC case, free for your desktop.
+The whole posse, free for your desktop. Click a picture to see it full size.
 
-<div align="center">
-<a href="wallpapers/pixel-posse-wallpaper-2560x1440.png"><img src="wallpapers/pixel-posse-wallpaper-1920x1080.png" width="480" alt="Pixel Posse wallpaper: the posse inside a giant PC case"></a>
-</div>
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="wallpapers/pixel-posse-wallpaper-2560x1440.png"><img src="assets/previews/pc-case-pixel.jpg" alt="Pixel art: the posse inside a giant PC case"></a><br>
+<b>Pixel PC</b> · also moves!
+</td>
+<td width="50%" align="center">
+<a href="wallpapers/illustrated/pixel-posse-cartoon-pc-2560x1440.png"><img src="assets/previews/cartoon-pc.jpg" alt="Cartoon: the posse goofing around inside a PC case"></a><br>
+<b>Cartoon PC</b>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="wallpapers/illustrated/pixel-posse-anime-charge-2560x1440.png"><img src="assets/previews/anime-charge.jpg" alt="Anime: the posse charges toward you with the Glitch Gang behind them"></a><br>
+<b>Anime Charge</b>
+</td>
+<td width="50%" align="center">
+<a href="wallpapers/illustrated/pixel-posse-comic-panels-2560x1440.png"><img src="assets/previews/comic-panels.jpg" alt="Comic book: Pixel Posse vs. the Glitch Gang, one panel per mascot"></a><br>
+<b>Comic: Pixel Posse vs. the Glitch Gang</b>
+</td>
+</tr>
+</table>
 
-| Size | Still picture | Live (moving, loops) |
+| Wallpaper | 1920 × 1080 | 2560 × 1440 |
 |---|---|---|
-| 1920 × 1080 | [PNG](wallpapers/pixel-posse-wallpaper-1920x1080.png) | [MP4](wallpapers/pixel-posse-live-wallpaper-1920x1080.mp4) |
-| 2560 × 1440 | [PNG](wallpapers/pixel-posse-wallpaper-2560x1440.png) | [MP4](wallpapers/pixel-posse-live-wallpaper-2560x1440.mp4) |
+| Pixel PC | [PNG](wallpapers/pixel-posse-wallpaper-1920x1080.png) · [moving MP4](wallpapers/pixel-posse-live-wallpaper-1920x1080.mp4) | [PNG](wallpapers/pixel-posse-wallpaper-2560x1440.png) · [moving MP4](wallpapers/pixel-posse-live-wallpaper-2560x1440.mp4) |
+| Cartoon PC | [PNG](wallpapers/illustrated/pixel-posse-cartoon-pc-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-cartoon-pc-2560x1440.png) |
+| Anime Charge | [PNG](wallpapers/illustrated/pixel-posse-anime-charge-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-anime-charge-2560x1440.png) |
+| Comic | [PNG](wallpapers/illustrated/pixel-posse-comic-panels-1920x1080.png) | [PNG](wallpapers/illustrated/pixel-posse-comic-panels-2560x1440.png) |
 
-To use a live wallpaper, open the MP4 in a free wallpaper app like Lively Wallpaper.
-
-**More styles are on the way:** an anime poster of the posse charging into battle, and a comic-book page. They'll show up here when they're ready.
+To use the moving wallpaper, open the MP4 in a free wallpaper app like Lively Wallpaper.
 
 The posse also dresses up for eight holidays, including Halloween and Christmas. The costumes appear automatically on
 the right days, and you can turn them off in each program.
@@ -224,3 +243,17 @@ This page is the posse's front door. Each program lives in its own repository wi
 releases. The downloads here are built from those releases by the **Build the pack** workflow, which grabs the newest
 `.exe` of each program, checks it against that program's own SHA-256 and bundles them all into one zip. A new pack is
 published whenever a program gets a new version.
+
+---
+
+## 💬 A note from the creator
+
+The Pixel Posse is a side project. I built these programs to make game settings and everyday PC problems easier to figure out.
+
+A heads-up: I don't have the time to learn all of this on my own, so AI helped write the code. If that's not for you, this is your warning.
+
+This is my first time making something like this, so please be careful. Read what each program tells you before you click, and don't push any changes you're unsure about.
+
+If something could be easier, please send a **Request a Feature**. Your idea might help you and a lot of other people too. If something goes wrong, please send a **Report a Bug** so I can track it down and fix it. You'll find both in the gear menu of every program.
+
+Thanks for giving the posse a try!
