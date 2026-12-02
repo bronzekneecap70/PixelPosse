@@ -7,7 +7,7 @@
 # The Pixel Posse
 
 **Eight free Windows helpers. Eight pixel-art mascots. One very crowded PC.**
-*Each one fixes one thing on your PC, in plain words.*
+*Each one tackles a single PC headache and explains it in plain English.*
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6)
 ![No install](https://img.shields.io/badge/install-none%20needed-2ea44f)
@@ -18,7 +18,7 @@
 
 <a href="https://github.com/bronzekneecap70/PixelPosse/releases/latest/download/PixelPosse-All.zip"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20the%20whole%20posse-PixelPosse--All.zip-E8463A?style=for-the-badge" height="44" alt="Download the whole posse (PixelPosse-All.zip)"></a>
 
-<sub>All eight programs in one zip (about 530 MB). Or pick only the one you need:</sub>
+<sub>All eight programs in one zip (about 530 MB), or grab just the one you need:</sub>
 
 <a href="https://github.com/bronzekneecap70/SettingsSensei/releases/latest/download/SettingsSensei.exe"><img src="https://img.shields.io/badge/Settings%20Sensei-d98cb3?style=flat-square" alt="Download Settings Sensei"></a>
 <a href="https://github.com/bronzekneecap70/cowboy-cooling/releases/latest/download/CowboyCooling.exe"><img src="https://img.shields.io/badge/Cowboy%20Cooling-3FC1B0?style=flat-square" alt="Download Cowboy Cooling"></a>
@@ -32,23 +32,23 @@
 </div>
 
 > [!WARNING]
-> **These are very early versions.** Not every feature of every program is fully tested yet. Use them at your own risk
-> and be careful. The programs ask before they change anything, and Undo buttons are there to help, but do not count on them.
+> **These are very early versions.** Not every feature has been fully tested yet, so please be careful and use them at
+> your own risk. The programs always ask before they change anything, and Undo buttons are there to help, but don't rely on them.
 
 ---
 
 ## 🔥 Who do you need?
 
-Tell the posse what is wrong. The right mascot rides out.
+Find your problem below, and the right mascot will ride to the rescue.
 
 | Your problem | Call | Program |
 |---|---|---|
-| My games run slow, or I do not know which graphics settings to pick | 🥋 Master RAMen | [Settings Sensei](https://github.com/bronzekneecap70/SettingsSensei) |
+| My games feel slow, or I don't know which graphics settings to pick | 🥋 Master RAMen | [Settings Sensei](https://github.com/bronzekneecap70/SettingsSensei) |
 | My PC is hot or loud, or a fan looks stuck | 🤠 Deputy Degrees | [Cowboy Cooling](https://github.com/bronzekneecap70/cowboy-cooling) |
 | Nobody hears me, I hear nothing, or my game plays in the wrong headset | 👽 Earl E. Adopter | [Take Me To Your Speaker](https://github.com/bronzekneecap70/tmtys) |
 | My PC takes forever to start | 🪖 Sgt. Bootstrap | [Sergeant Startup](https://github.com/bronzekneecap70/sergeant-startup) |
-| My drive is full and I do not know why | 🏴‍☠️ Captain Gigabeard | [Captain Storage](https://github.com/bronzekneecap70/captain-storage) |
-| My mouse double-clicks, a key does nothing, my controller drifts, or my webcam is gone | 🔎 Detective Ohms | [Input Inspector](https://github.com/bronzekneecap70/input-inspector) |
+| My drive is full and I don't know why | 🏴‍☠️ Captain Gigabeard | [Captain Storage](https://github.com/bronzekneecap70/captain-storage) |
+| My mouse double-clicks on its own, a key does nothing, my controller drifts, or my webcam isn't showing up | 🔎 Detective Ohms | [Input Inspector](https://github.com/bronzekneecap70/input-inspector) |
 | My game lags, my ping jumps, or my call breaks up | 🐨 Network Nigel | [Lag Ranger](https://github.com/bronzekneecap70/lag-ranger) |
 | Is this download safe to open? | 🦅 Agent Talon | [Eagle Eye](https://github.com/bronzekneecap70/eagle-eye) |
 
@@ -64,7 +64,7 @@ Tell the posse what is wrong. The right mascot rides out.
 **[Settings Sensei](https://github.com/bronzekneecap70/SettingsSensei)**<br>
 <sub>with **Master RAMen**</sub>
 
-Picks the in-game graphics settings that fit your PC and your goal: more frames, a better picture, or the middle.
+Picks the best in-game graphics settings for your PC and your goal: more frames, a better picture, or a balance of both.
 
 > *"WAX ON, V-SYNC OFF. SENSEI HAS SPOKEN."*
 
@@ -76,7 +76,7 @@ Picks the in-game graphics settings that fit your PC and your goal: more frames,
 **[Cowboy Cooling](https://github.com/bronzekneecap70/cowboy-cooling)**<br>
 <sub>with **Deputy Degrees** and **Chilly Filly**</sub>
 
-Watches the temperatures of your CPU, graphics card and drives, and tells you when something runs hot.
+Keeps an eye on your CPU, graphics card and drive temperatures, and lets you know when something gets too hot.
 
 > *"Keep it cool, partner. I've got my temp gun on that graphics card."*
 
@@ -90,7 +90,7 @@ Watches the temperatures of your CPU, graphics card and drives, and tells you wh
 **[Take Me To Your Speaker](https://github.com/bronzekneecap70/tmtys)**<br>
 <sub>with **Earl E. Adopter**</sub>
 
-Finds out why your mic, speakers or headset do not work, and fixes most problems in one click.
+Figures out why your mic, speakers or headset aren't working, and fixes most problems in one click.
 
 > *"Greetings, fellow human. On my home planet... I mean, in Ohio, we always check the mic first."*
 
@@ -102,7 +102,7 @@ Finds out why your mic, speakers or headset do not work, and fixes most problems
 **[Sergeant Startup](https://github.com/bronzekneecap70/sergeant-startup)**<br>
 <sub>with **Sgt. Bootstrap**</sub>
 
-Shows every app that starts with Windows, tells you which ones can go, and turns them off with one click.
+Shows every app that starts with Windows, tells you which ones you can skip, and turns them off in one click.
 
 > *"LISTEN UP, APPS! NOBODY STARTS!"*
 
@@ -116,7 +116,7 @@ Shows every app that starts with Windows, tells you which ones can go, and turns
 **[Captain Storage](https://github.com/bronzekneecap70/captain-storage)**<br>
 <sub>with **Captain Gigabeard** and **Parrot-byte**</sub>
 
-Finds the biggest files and folders on your drives. You pick what goes, and it goes to the Recycle Bin only.
+Finds the biggest files and folders on your drives. You choose what goes, and it only ever goes to the Recycle Bin.
 
 > *"Arr! Ye be sailin' a full drive!"* <sub>*Squawk! Full drive!*</sub>
 
@@ -128,7 +128,7 @@ Finds the biggest files and folders on your drives. You pick what goes, and it g
 **[Input Inspector](https://github.com/bronzekneecap70/input-inspector)**<br>
 <sub>with **Detective Ohms**</sub>
 
-Tests your mouse, keyboard, controller and webcam, and tells you if a part is clean or guilty.
+Tests your mouse, keyboard, controller and webcam, and tells you whether each one is clean or guilty.
 
 > *"Is not you who double-clicks. Is mouse. Every button has story, da."*
 
@@ -142,7 +142,7 @@ Tests your mouse, keyboard, controller and webcam, and tells you if a part is cl
 **[Lag Ranger](https://github.com/bronzekneecap70/lag-ranger)**<br>
 <sub>with **Network Nigel**</sub>
 
-Checks your ping, packet loss and Wi-Fi in about 30 seconds, and names the cause of the lag.
+Checks your ping, packet loss and Wi-Fi in about 30 seconds, then tells you what's causing the lag.
 
 > *"Crikey! That's not your internet, mate. That's a download hidin' in the bush."*
 
@@ -154,7 +154,7 @@ Checks your ping, packet loss and Wi-Fi in about 30 seconds, and names the cause
 **[Eagle Eye](https://github.com/bronzekneecap70/eagle-eye)**<br>
 <sub>with **Agent Talon**</sub>
 
-Checks a file, a folder or a download link before you open it, and gives you one clear word.
+Checks a file, folder or download link before you open it, and sums up the result in one clear word.
 
 > *"Check first. Open second. Not on my watch."*
 
@@ -169,36 +169,36 @@ Checks a file, a folder or a download link before you open it, and gives you one
 
 | | Promise | What it means |
 |---|---|---|
-| 💸 | **Free** | Every program is free. No ads, no trial, no account. |
-| 📦 | **No install** | Each program is one `.exe` file. Double-click it to start. |
-| 🔒 | **Private** | Your files, devices, temperatures and app lists stay on your PC. Nothing about you is sent. Online extras (update checks, bug reports) work only when the program is set to Online, and a bug report shows you the full text before you click **Send**. |
-| ✋ | **You decide** | The programs check and tell you. They change something only after you click, and most changes have an **Undo**. |
-| 🛡️ | **No admin needed** | No program needs admin rights to start. A few extra checks can ask for them, and they tell you why first. |
+| 💸 | **Free** | Every program is free. No ads, no trials, no accounts. |
+| 📦 | **No install** | Each program is a single `.exe` file. Just double-click it to start. |
+| 🔒 | **Private** | Your files, devices, temperatures and app lists stay on your PC. Nothing about you is ever sent. Online extras like update checks and bug reports only work when a program is set to Online, and you always see the full text of a bug report before you click **Send**. |
+| ✋ | **You decide** | The programs check things and tell you what they find. They only change something after you click, and most changes can be undone. |
+| 🛡️ | **No admin needed** | None of the programs need admin rights to start. A few extra checks may ask for them, and they explain why first. |
 
 ---
 
 ## ⬇️ How to start
 
-1. Click **Download the whole posse** at the top, or one program's button.
-2. If you took the zip: right-click it, click **Extract All**, and open the `PixelPosse` folder.
-3. Double-click a program.
-4. Windows may show *"Windows protected your PC"* the first time. Click **More info**, then **Run anyway**.
-   This shows because the programs are new and not signed with a paid certificate.
+1. Click **Download the whole posse** at the top, or the button for a single program.
+2. If you downloaded the zip, right-click it, choose **Extract All**, then open the `PixelPosse` folder.
+3. Double-click any program to start it.
+4. The first time, Windows may say *"Windows protected your PC."* Click **More info**, then **Run anyway**.
+   This happens because the programs are new and aren't signed with a paid certificate.
 
-You need Windows 10 or 11, 64-bit.
+You'll need Windows 10 or 11 (64-bit).
 
-**Updates:** each program has **Check for Updates** in its gear menu. It gets the newest version from that program's own page.
+**Updates:** each program has **Check for Updates** in its gear menu, which grabs the newest version from that program's own page.
 
-**Check a download:** every release lists the SHA-256 of each file (also in `SHA256SUMS.txt`).
-In PowerShell: `Get-FileHash .\PixelPosse-All.zip -Algorithm SHA256`.
+**Check a download:** every release lists the SHA-256 of each file (it's also in `SHA256SUMS.txt`).
+To check a file in PowerShell, run `Get-FileHash .\PixelPosse-All.zip -Algorithm SHA256`.
 
-**Found a bug or want a feature?** Open the program, click the **gear**, then **Report a Bug** or **Request a Feature**.
+**Found a bug or want a feature?** Open the program, click the **gear**, then choose **Report a Bug** or **Request a Feature**.
 
 ---
 
 ## 🖼️ Wallpapers
 
-The whole posse inside a giant PC case, free for your desktop.
+The whole posse packed inside a giant PC case, free for your desktop.
 
 <div align="center">
 <a href="wallpapers/pixel-posse-wallpaper-2560x1440.png"><img src="wallpapers/pixel-posse-wallpaper-1920x1080.png" width="480" alt="Pixel Posse wallpaper: the posse inside a giant PC case"></a>
@@ -209,38 +209,18 @@ The whole posse inside a giant PC case, free for your desktop.
 | 1920 × 1080 | [PNG](wallpapers/pixel-posse-wallpaper-1920x1080.png) | [MP4](wallpapers/pixel-posse-live-wallpaper-1920x1080.mp4) |
 | 2560 × 1440 | [PNG](wallpapers/pixel-posse-wallpaper-2560x1440.png) | [MP4](wallpapers/pixel-posse-live-wallpaper-2560x1440.mp4) |
 
-To use a live wallpaper, open the MP4 in a free wallpaper program such as Lively Wallpaper.
+To use a live wallpaper, open the MP4 in a free wallpaper app like Lively Wallpaper.
 
-**More styles soon:** an anime poster of the posse on the charge, and a comic-book page. They come here when they are ready.
+**More styles are on the way:** an anime poster of the posse charging into battle, and a comic-book page. They'll show up here when they're ready.
 
-The posse also dresses up for eight holidays (Halloween, Christmas and more). The costumes come on by themselves on
+The posse also dresses up for eight holidays, including Halloween and Christmas. The costumes appear automatically on
 the right days, and you can turn them off in each program.
-
----
-
-## 🔥 Overheard at the campfire
-
-> **Sgt. Bootstrap:** WHO SAID THAT GAME LAUNCHER COULD START WITH WINDOWS?!<br>
-> **Captain Gigabeard:** Arr, an' it be takin' forty gigs o' me hold too.
-
-> **Deputy Degrees:** Sensei, your graphics card is runnin' mighty hot.<br>
-> **Master RAMen:** SENSEI CALLS IT "ULTRA SETTINGS."
-
-> **Earl E. Adopter:** Nice antenna, Nigel.<br>
-> **Network Nigel:** It's a router, mate.<br>
-> **Earl E. Adopter:** Right. Router. We have those in Ohio. Lots of them. Normal amount.
-
-> **Detective Ohms:** Bird. Your briefcase beeps. Is suspicious.<br>
-> **Agent Talon:** It's a scanner, detective. Not on my watch.
-
-> **Parrot-byte:** SQUAWK! RECYCLE BIN! RECYCLE BIN!<br>
-> **Captain Gigabeard:** Aye, matey. Never the plank. Always the bin.
 
 ---
 
 ## 🧰 About this page
 
-This page is the posse's front door. Each program lives in its own repository with its own code, change log and
-releases. The download here is built from those releases by the **Build the pack** workflow: it takes the newest
-`.exe` of each program, checks it against that program's own SHA-256, and puts them all in one zip. A new pack is
-published when a program gets a new version.
+This page is the posse's front door. Each program lives in its own repository with its own code, changelog and
+releases. The downloads here are built from those releases by the **Build the pack** workflow, which grabs the newest
+`.exe` of each program, checks it against that program's own SHA-256 and bundles them all into one zip. A new pack is
+published whenever a program gets a new version.
